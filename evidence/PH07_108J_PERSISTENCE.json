@@ -1,0 +1,484 @@
+{
+  "status": "restored_20mhz",
+  "candidate_read_pass": true,
+  "candidate_clean_probe_pass": true,
+  "candidate_flash_verified": true,
+  "baseline_clean_pass": true,
+  "rollback_read_pass": true,
+  "rollback_flash_verified": true,
+  "sector_probe_pass": true,
+  "cmd18_probe_pass": true,
+  "filesystem_mount_pass": true,
+  "filesystem_read_pass": true,
+  "fs_multi_pass": true,
+  "fs_multi_blocks": 2884,
+  "prior_file_persisted": true,
+  "physical_write_locked": true,
+  "extended_gap_max_bits": 0,
+  "extended_gap_pass": true,
+  "max_wait_us": 0,
+  "fallback_blocks": 0,
+  "fallback_pass": true,
+  "content_persistence_pass": true,
+  "persistence_pass": true,
+  "persistence_final": [
+    {
+      "files": "16",
+      "bytes": "1048576",
+      "read_us": "542408",
+      "rc": "0"
+    }
+  ],
+  "completed_boots": 1,
+  "bulk_read_KiB_s": 1887.8777599150455,
+  "content_prior": [
+    {
+      "name": "STORY.TXT",
+      "bytes": "96",
+      "rc": "0"
+    },
+    {
+      "name": "WORLD.JSN",
+      "bytes": "77",
+      "rc": "0"
+    },
+    {
+      "name": "THEME.MID",
+      "bytes": "44",
+      "rc": "0"
+    },
+    {
+      "name": "AMBIENT.MOD",
+      "bytes": "2108",
+      "rc": "0"
+    },
+    {
+      "name": "FACE.BMP",
+      "bytes": "822",
+      "rc": "0"
+    },
+    {
+      "name": "BULK.BIN",
+      "bytes": "32768",
+      "rc": "0"
+    }
+  ],
+  "persistence_files": [
+    {
+      "index": "0",
+      "bytes": "65536",
+      "read_us": "34172",
+      "rc": "0"
+    },
+    {
+      "index": "1",
+      "bytes": "65536",
+      "read_us": "33650",
+      "rc": "0"
+    },
+    {
+      "index": "2",
+      "bytes": "65536",
+      "read_us": "33635",
+      "rc": "0"
+    },
+    {
+      "index": "3",
+      "bytes": "65536",
+      "read_us": "33653",
+      "rc": "0"
+    },
+    {
+      "index": "4",
+      "bytes": "65536",
+      "read_us": "33613",
+      "rc": "0"
+    },
+    {
+      "index": "5",
+      "bytes": "65536",
+      "read_us": "33689",
+      "rc": "0"
+    },
+    {
+      "index": "6",
+      "bytes": "65536",
+      "read_us": "34553",
+      "rc": "0"
+    },
+    {
+      "index": "7",
+      "bytes": "65536",
+      "read_us": "33570",
+      "rc": "0"
+    },
+    {
+      "index": "8",
+      "bytes": "65536",
+      "read_us": "33638",
+      "rc": "0"
+    },
+    {
+      "index": "9",
+      "bytes": "65536",
+      "read_us": "33779",
+      "rc": "0"
+    },
+    {
+      "index": "10",
+      "bytes": "65536",
+      "read_us": "33771",
+      "rc": "0"
+    },
+    {
+      "index": "11",
+      "bytes": "65536",
+      "read_us": "33788",
+      "rc": "0"
+    },
+    {
+      "index": "12",
+      "bytes": "65536",
+      "read_us": "35236",
+      "rc": "0"
+    },
+    {
+      "index": "13",
+      "bytes": "65536",
+      "read_us": "33771",
+      "rc": "0"
+    },
+    {
+      "index": "14",
+      "bytes": "65536",
+      "read_us": "34096",
+      "rc": "0"
+    },
+    {
+      "index": "15",
+      "bytes": "65536",
+      "read_us": "33794",
+      "rc": "0"
+    }
+  ],
+  "qualified_block_counts": [
+    64,
+    128
+  ],
+  "retry_errors_count": 0,
+  "retry_recoveries_count": 0,
+  "extended_gap_frames_count": 0,
+  "timed_wait_frames_count": 0,
+  "fallback_frames_count": 0,
+  "filesystem_faults_count": 0,
+  "unexpected_write_markers_count": 0,
+  "candidate_observation": {
+    "rom_boots": 1,
+    "app_ready": true,
+    "management_connected": true,
+    "exception_count": 0,
+    "psram_test_ok": true,
+    "freq": [
+      [
+        "25000",
+        "40000",
+        "40000",
+        "0"
+      ]
+    ],
+    "trials": [
+      [
+        "1",
+        "131072",
+        "3511",
+        "28509dc5"
+      ],
+      [
+        "2",
+        "131072",
+        "3501",
+        "28509dc5"
+      ],
+      [
+        "3",
+        "131072",
+        "3503",
+        "28509dc5"
+      ]
+    ],
+    "timing_splits": [
+      [
+        "1",
+        "284",
+        "3227"
+      ],
+      [
+        "2",
+        "269",
+        "3232"
+      ],
+      [
+        "3",
+        "270",
+        "3233"
+      ]
+    ],
+    "read_pass": true
+  },
+  "rollback_observation": {
+    "rom_boots": 1,
+    "app_ready": true,
+    "management_connected": true,
+    "exception_count": 0,
+    "psram_test_ok": true,
+    "freq": [
+      [
+        "20000",
+        "20000",
+        "20000",
+        "0"
+      ]
+    ],
+    "trials": [
+      [
+        "1",
+        "131072",
+        "3502",
+        "28509dc5"
+      ],
+      [
+        "2",
+        "131072",
+        "3480",
+        "28509dc5"
+      ],
+      [
+        "3",
+        "131072",
+        "3478",
+        "28509dc5"
+      ]
+    ],
+    "timing_splits": [],
+    "read_pass": true
+  },
+  "baseline_observation": {
+    "rom_boots": 1,
+    "app_ready": true,
+    "management_connected": true,
+    "exception_count": 0,
+    "psram_test_ok": true,
+    "freq": [
+      [
+        "20000",
+        "20000",
+        "20000",
+        "0"
+      ]
+    ],
+    "trials": [
+      [
+        "1",
+        "131072",
+        "3514",
+        "28509dc5"
+      ],
+      [
+        "2",
+        "131072",
+        "3476",
+        "28509dc5"
+      ],
+      [
+        "3",
+        "131072",
+        "3476",
+        "28509dc5"
+      ]
+    ],
+    "timing_splits": [],
+    "read_pass": true
+  },
+  "boot_summaries": [
+    {
+      "boot": 1,
+      "evaluation": {
+        "candidate_read_pass": true,
+        "candidate_clean_probe_pass": true,
+        "sector_probe_pass": true,
+        "cmd18_probe_pass": true,
+        "filesystem_mount_pass": true,
+        "filesystem_read_pass": true,
+        "fs_multi_pass": true,
+        "fs_multi_blocks": 2884,
+        "prior_file_persisted": true,
+        "physical_write_locked": true,
+        "extended_gap_max_bits": 0,
+        "extended_gap_pass": true,
+        "max_wait_us": 0,
+        "fallback_blocks": 0,
+        "fallback_pass": true,
+        "content_persistence_pass": true,
+        "persistence_pass": true,
+        "persistence_final": [
+          {
+            "files": "16",
+            "bytes": "1048576",
+            "read_us": "542408",
+            "rc": "0"
+          }
+        ],
+        "bulk_read_KiB_s": 1887.8777599150455,
+        "content_prior": [
+          {
+            "name": "STORY.TXT",
+            "bytes": "96",
+            "rc": "0"
+          },
+          {
+            "name": "WORLD.JSN",
+            "bytes": "77",
+            "rc": "0"
+          },
+          {
+            "name": "THEME.MID",
+            "bytes": "44",
+            "rc": "0"
+          },
+          {
+            "name": "AMBIENT.MOD",
+            "bytes": "2108",
+            "rc": "0"
+          },
+          {
+            "name": "FACE.BMP",
+            "bytes": "822",
+            "rc": "0"
+          },
+          {
+            "name": "BULK.BIN",
+            "bytes": "32768",
+            "rc": "0"
+          }
+        ],
+        "persistence_files": [
+          {
+            "index": "0",
+            "bytes": "65536",
+            "read_us": "34172",
+            "rc": "0"
+          },
+          {
+            "index": "1",
+            "bytes": "65536",
+            "read_us": "33650",
+            "rc": "0"
+          },
+          {
+            "index": "2",
+            "bytes": "65536",
+            "read_us": "33635",
+            "rc": "0"
+          },
+          {
+            "index": "3",
+            "bytes": "65536",
+            "read_us": "33653",
+            "rc": "0"
+          },
+          {
+            "index": "4",
+            "bytes": "65536",
+            "read_us": "33613",
+            "rc": "0"
+          },
+          {
+            "index": "5",
+            "bytes": "65536",
+            "read_us": "33689",
+            "rc": "0"
+          },
+          {
+            "index": "6",
+            "bytes": "65536",
+            "read_us": "34553",
+            "rc": "0"
+          },
+          {
+            "index": "7",
+            "bytes": "65536",
+            "read_us": "33570",
+            "rc": "0"
+          },
+          {
+            "index": "8",
+            "bytes": "65536",
+            "read_us": "33638",
+            "rc": "0"
+          },
+          {
+            "index": "9",
+            "bytes": "65536",
+            "read_us": "33779",
+            "rc": "0"
+          },
+          {
+            "index": "10",
+            "bytes": "65536",
+            "read_us": "33771",
+            "rc": "0"
+          },
+          {
+            "index": "11",
+            "bytes": "65536",
+            "read_us": "33788",
+            "rc": "0"
+          },
+          {
+            "index": "12",
+            "bytes": "65536",
+            "read_us": "35236",
+            "rc": "0"
+          },
+          {
+            "index": "13",
+            "bytes": "65536",
+            "read_us": "33771",
+            "rc": "0"
+          },
+          {
+            "index": "14",
+            "bytes": "65536",
+            "read_us": "34096",
+            "rc": "0"
+          },
+          {
+            "index": "15",
+            "bytes": "65536",
+            "read_us": "33794",
+            "rc": "0"
+          }
+        ],
+        "qualified_block_counts": [
+          64,
+          128
+        ]
+      },
+      "observation": {
+        "rom_boots": 1,
+        "app_ready": true,
+        "management_connected": true,
+        "exception_count": 0,
+        "freq": [
+          [
+            "25000",
+            "40000",
+            "40000",
+            "0"
+          ]
+        ]
+      }
+    }
+  ],
+  "qualification_note": "First boot passed 22 files; reset 2 failed to connect to bootloader (no-reset); three-reset qualification incomplete, safe rollback passed."
+}

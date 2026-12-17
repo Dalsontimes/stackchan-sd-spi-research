@@ -1,0 +1,22 @@
+{
+  "STORY.TXT": {
+    "bytes": 96,
+    "sha256": "526b9b2713ef807ea33fea1780bfdabd3aeac3176250966b4643b06340cc198c"
+  },
+  "WORLD.JSN": {
+    "bytes": 77,
+    "sha256": "3d076da5d19d92e030e1f88ecd8e22fbdfabe23765bbb047235293be3e3b156d"
+  },
+  "THEME.MID": {
+    "bytes": 44,
+    "sha256": "6539e2360f66f9beb38bf4bb429a4961e7daafd4c0b18fa17c9a162404337581"
+  },
+  "AMBIENT.MOD": {
+    "bytes": 2108,
+    "sha256": "87210298917fe3b0f92717cc449a125b5b66252baf688998e24e65764c3be1e8"
+  },
+  "FACE.BMP": {
+    "bytes": 822,
+    "sha256": "7920e3e897fb22d25609e8485cb614e6596655d0b1e3a6ac3d600234536678c7"
+  }
+}

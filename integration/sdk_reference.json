@@ -1,0 +1,22 @@
+{
+  "components/esp_driver_sdspi/src/sdspi_host.c": {
+    "local_sdk_base_sha256": "bc4cf01495f90027f387234edbe5f7eebf41e7f12155c56c1f7a7fd2e5d04e4d",
+    "original_name": "sdspi_host.trace.c"
+  },
+  "components/esp_driver_sdspi/src/sdspi_transaction.c": {
+    "local_sdk_base_sha256": "f2f7c02c86f14805e5f774035807f82b67d4c164ea87224d8db495bc32e9bbf8",
+    "original_name": "sdspi_transaction.trace.c"
+  },
+  "components/sdmmc/sdmmc_sd.c": {
+    "local_sdk_base_sha256": "a9319a4a65904164e4e9b14c854401e2dcaeeb58d01822d06da0aca2216a6d02",
+    "original_name": "sdmmc_sd.c"
+  },
+  "components/fatfs/diskio/diskio_sdmmc.c": {
+    "local_sdk_base_sha256": "2dc94f4b4f88e6bbed99557250c079466ebe06b66b0a87ff5369ef09f92f4b8d",
+    "original_name": "diskio_sdmmc.c"
+  },
+  "components/fatfs/vfs/vfs_fat_sdmmc.c": {
+    "local_sdk_base_sha256": "33ba8730df6309d18534063556f3b3f469f6190c9d4e184ab99a13382ae26d8c",
+    "original_name": "vfs_fat_sdmmc.c"
+  }
+}

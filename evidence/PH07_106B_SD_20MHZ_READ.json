@@ -1,0 +1,33 @@
+{
+  "read_integrity_pass": true,
+  "timing_includes_verification": true,
+  "freq": {
+    "requested_khz": 20000,
+    "negotiated_khz": 20000,
+    "actual_khz": 20000,
+    "freq_err": 0
+  },
+  "trials": [
+    {
+      "trial": 1,
+      "bytes": 131072,
+      "ms": 3491,
+      "fnv": "28509dc5",
+      "MBps_including_verify": 0.0375
+    },
+    {
+      "trial": 2,
+      "bytes": 131072,
+      "ms": 3477,
+      "fnv": "28509dc5",
+      "MBps_including_verify": 0.0377
+    },
+    {
+      "trial": 3,
+      "bytes": 131072,
+      "ms": 3472,
+      "fnv": "28509dc5",
+      "MBps_including_verify": 0.0378
+    }
+  ]
+}

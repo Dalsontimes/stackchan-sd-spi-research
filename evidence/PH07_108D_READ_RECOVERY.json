@@ -1,0 +1,159 @@
+{
+  "status": "restored_20mhz",
+  "candidate_read_pass": true,
+  "candidate_clean_probe_pass": true,
+  "candidate_flash_verified": true,
+  "baseline_clean_pass": true,
+  "rollback_read_pass": true,
+  "rollback_flash_verified": true,
+  "sector_probe_pass": true,
+  "cmd18_probe_pass": true,
+  "filesystem_mount_pass": true,
+  "filesystem_read_pass": true,
+  "fs_multi_pass": true,
+  "fs_multi_blocks": 4864,
+  "physical_write_locked": true,
+  "stress_pass": true,
+  "stress_final": [
+    {
+      "bytes": "2097152",
+      "read_us": "1038385",
+      "rc": "0"
+    }
+  ],
+  "qualified_block_counts": [
+    64,
+    128
+  ],
+  "retry_errors_count": 0,
+  "retry_recoveries_count": 0,
+  "filesystem_faults_count": 0,
+  "unexpected_write_markers_count": 0,
+  "candidate_observation": {
+    "rom_boots": 1,
+    "app_ready": true,
+    "management_connected": true,
+    "exception_count": 0,
+    "psram_test_ok": true,
+    "freq": [
+      [
+        "25000",
+        "40000",
+        "40000",
+        "0"
+      ]
+    ],
+    "trials": [
+      [
+        "1",
+        "131072",
+        "3509",
+        "28509dc5"
+      ],
+      [
+        "2",
+        "131072",
+        "3500",
+        "28509dc5"
+      ],
+      [
+        "3",
+        "131072",
+        "3498",
+        "28509dc5"
+      ]
+    ],
+    "timing_splits": [
+      [
+        "1",
+        "274",
+        "3235"
+      ],
+      [
+        "2",
+        "264",
+        "3236"
+      ],
+      [
+        "3",
+        "260",
+        "3238"
+      ]
+    ],
+    "read_pass": true
+  },
+  "rollback_observation": {
+    "rom_boots": 1,
+    "app_ready": true,
+    "management_connected": true,
+    "exception_count": 0,
+    "psram_test_ok": true,
+    "freq": [
+      [
+        "20000",
+        "20000",
+        "20000",
+        "0"
+      ]
+    ],
+    "trials": [
+      [
+        "1",
+        "131072",
+        "3497",
+        "28509dc5"
+      ],
+      [
+        "2",
+        "131072",
+        "3482",
+        "28509dc5"
+      ],
+      [
+        "3",
+        "131072",
+        "3488",
+        "28509dc5"
+      ]
+    ],
+    "timing_splits": [],
+    "read_pass": true
+  },
+  "baseline_observation": {
+    "rom_boots": 1,
+    "app_ready": true,
+    "management_connected": true,
+    "exception_count": 0,
+    "psram_test_ok": true,
+    "freq": [
+      [
+        "20000",
+        "20000",
+        "20000",
+        "0"
+      ]
+    ],
+    "trials": [
+      [
+        "1",
+        "131072",
+        "3507",
+        "28509dc5"
+      ],
+      [
+        "2",
+        "131072",
+        "3483",
+        "28509dc5"
+      ],
+      [
+        "3",
+        "131072",
+        "3484",
+        "28509dc5"
+      ]
+    ],
+    "timing_splits": [],
+    "read_pass": true
+  }
+}

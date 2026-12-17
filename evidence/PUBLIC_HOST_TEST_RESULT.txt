@@ -1,0 +1,4 @@
+PASS: 512 retry-gate combinations; CRC error block identified; no bad-data commit; fresh valid retry exact match.
+PASS: default and expanded token-gap boundaries, 8-block window rollover, exact data, fail-closed.
+PASS: monotonic 100ms per-token boundary, immediate reset after token, peak tracking.
+All selected synthetic host tests passed.

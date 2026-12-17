@@ -1,0 +1,10 @@
+{
+  "base_c_sha256": "6bb3e2fab4b1cf2cb2cb7eb2c093ca3d63365afdda36fd89bfc81dd435f4a976",
+  "candidate_sha256": "d49d92642cbbc9db8b0608daa9d0e777db01991690868aa2420e93dd464de537",
+  "bytes": 8981296,
+  "partition_size_check": true,
+  "markers_present": true,
+  "installed": false,
+  "read_only": true,
+  "source_sha256": "2142b7842e9b5dc47eac9af4ca0a13f3462d52e1b1d22acbd155953663e8f400"
+}

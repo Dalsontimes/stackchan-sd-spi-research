@@ -1,0 +1,11 @@
+{
+  "base_108B_sha256": "f208d7924ee87b1edefd5efb3d1738306083eaf0788b40f97b64dd9fea93bc8f",
+  "candidate_sha256": "d73688b1d30cab64f9721e16d9a11f2e88ae5bc4b3faf7c951101a2c996e9713",
+  "bytes": 8994848,
+  "partition_size_check": true,
+  "markers_present": true,
+  "installed": false,
+  "read_only": false,
+  "scoped_write_test": true,
+  "source_sha256": "b082718c560e27c9a16ad993792e848038609db817c602b575a0cd3652e2cdc0"
+}

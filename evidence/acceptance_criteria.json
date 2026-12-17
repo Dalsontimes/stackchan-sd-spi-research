@@ -1,0 +1,21 @@
+{
+  "designation": "PH109 application-level qualification target; not yet passed",
+  "minimum": {
+    "read_KiB_s": 512,
+    "write_KiB_s": 100
+  },
+  "preferred": {
+    "read_KiB_s": 1024,
+    "write_KiB_s": 256
+  },
+  "mandatory": {
+    "read_stress_bytes": 67108864,
+    "write_test_bytes": 1048576,
+    "power_cycles": 3,
+    "uncorrectable_errors": 0,
+    "data_mismatches": 0,
+    "music_and_lcd_concurrency": true,
+    "text_image_mixed_io": true
+  },
+  "scope": "Read-only G qualifies storage reading only. Write, rename/delete of dedicated test artifacts only, power-cycle persistence and application concurrency need separate tests; no format or changes to existing user data. Clock chosen by stability rather than maximum speed."
+}

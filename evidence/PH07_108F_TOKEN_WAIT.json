@@ -1,0 +1,128 @@
+{
+  "status": "rollback_boot_unconfirmed",
+  "candidate_read_pass": false,
+  "candidate_clean_probe_pass": true,
+  "candidate_flash_verified": true,
+  "baseline_clean_pass": true,
+  "rollback_read_pass": false,
+  "rollback_flash_verified": true,
+  "sector_probe_pass": true,
+  "cmd18_probe_pass": true,
+  "filesystem_mount_pass": true,
+  "filesystem_read_pass": false,
+  "fs_multi_pass": false,
+  "fs_multi_blocks": 576,
+  "physical_write_locked": true,
+  "stress_pass": false,
+  "stress_final": [
+    {
+      "bytes": "278528",
+      "read_us": "184995",
+      "rc": "-4"
+    }
+  ],
+  "extended_gap_max_bits": 11464,
+  "extended_gap_pass": true,
+  "qualified_block_counts": [
+    64,
+    128
+  ],
+  "retry_errors_count": 3,
+  "retry_recoveries_count": 0,
+  "extended_gap_frames_count": 5,
+  "filesystem_faults_count": 1,
+  "unexpected_write_markers_count": 0,
+  "candidate_observation": {
+    "rom_boots": 1,
+    "app_ready": true,
+    "management_connected": true,
+    "exception_count": 0,
+    "psram_test_ok": true,
+    "freq": [
+      [
+        "25000",
+        "40000",
+        "40000",
+        "0"
+      ]
+    ],
+    "trials": [],
+    "timing_splits": [],
+    "read_pass": false
+  },
+  "rollback_observation": {
+    "rom_boots": 1,
+    "app_ready": true,
+    "management_connected": false,
+    "exception_count": 0,
+    "psram_test_ok": true,
+    "freq": [
+      [
+        "20000",
+        "20000",
+        "20000",
+        "0"
+      ]
+    ],
+    "trials": [
+      [
+        "1",
+        "131072",
+        "4096",
+        "28509dc5"
+      ],
+      [
+        "2",
+        "131072",
+        "3487",
+        "28509dc5"
+      ],
+      [
+        "3",
+        "131072",
+        "3482",
+        "28509dc5"
+      ]
+    ],
+    "timing_splits": [],
+    "read_pass": true
+  },
+  "baseline_observation": {
+    "rom_boots": 1,
+    "app_ready": true,
+    "management_connected": true,
+    "exception_count": 0,
+    "psram_test_ok": true,
+    "freq": [
+      [
+        "20000",
+        "20000",
+        "20000",
+        "0"
+      ]
+    ],
+    "trials": [
+      [
+        "1",
+        "131072",
+        "3500",
+        "28509dc5"
+      ],
+      [
+        "2",
+        "131072",
+        "3477",
+        "28509dc5"
+      ],
+      [
+        "3",
+        "131072",
+        "3478",
+        "28509dc5"
+      ]
+    ],
+    "timing_splits": [],
+    "read_pass": true
+  },
+  "qualification_note": "272KiB then repeated GAP at LBA31263; no successful full stress test."
+}

@@ -1,0 +1,100 @@
+{
+  "status": "restored_20mhz",
+  "candidate_read_pass": false,
+  "candidate_clean_probe_pass": true,
+  "candidate_flash_verified": true,
+  "baseline_clean_pass": true,
+  "rollback_read_pass": true,
+  "rollback_flash_verified": true,
+  "sector_probe_pass": true,
+  "cmd18_probe_pass": false,
+  "qualified_block_counts": [
+    64,
+    128
+  ],
+  "candidate_observation": {
+    "rom_boots": 1,
+    "app_ready": true,
+    "management_connected": true,
+    "exception_count": 0,
+    "psram_test_ok": true,
+    "freq": [],
+    "trials": [],
+    "timing_splits": [],
+    "read_pass": false
+  },
+  "rollback_observation": {
+    "rom_boots": 1,
+    "app_ready": true,
+    "management_connected": true,
+    "exception_count": 0,
+    "psram_test_ok": true,
+    "freq": [
+      [
+        "20000",
+        "20000",
+        "20000",
+        "0"
+      ]
+    ],
+    "trials": [
+      [
+        "1",
+        "131072",
+        "3504",
+        "28509dc5"
+      ],
+      [
+        "2",
+        "131072",
+        "3477",
+        "28509dc5"
+      ],
+      [
+        "3",
+        "131072",
+        "3471",
+        "28509dc5"
+      ]
+    ],
+    "timing_splits": [],
+    "read_pass": true
+  },
+  "baseline_observation": {
+    "rom_boots": 1,
+    "app_ready": true,
+    "management_connected": true,
+    "exception_count": 0,
+    "psram_test_ok": true,
+    "freq": [
+      [
+        "20000",
+        "20000",
+        "20000",
+        "0"
+      ]
+    ],
+    "trials": [
+      [
+        "1",
+        "131072",
+        "3509",
+        "28509dc5"
+      ],
+      [
+        "2",
+        "131072",
+        "3488",
+        "28509dc5"
+      ],
+      [
+        "3",
+        "131072",
+        "3478",
+        "28509dc5"
+      ]
+    ],
+    "timing_splits": [],
+    "read_pass": true
+  }
+}

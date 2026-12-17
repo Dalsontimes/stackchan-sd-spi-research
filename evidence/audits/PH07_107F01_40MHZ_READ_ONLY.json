@@ -1,0 +1,47 @@
+{
+  "all_verified": true,
+  "single_frames": 42,
+  "native": 16,
+  "high_speed": 26,
+  "high_speed_phase_counts": {
+    "0": 26
+  },
+  "distinct_reference_hashes": 4,
+  "rows": [
+    {
+      "blocks": 4,
+      "payload_bytes": 2048,
+      "total_us": 1781,
+      "MiB_s": 1.09664514317799,
+      "spi_us": 800,
+      "decode_us": 611,
+      "verify_us": 52,
+      "stop_us": 62,
+      "phase_counts": {
+        "0": 4
+      },
+      "residual_bits": 0,
+      "stop_rbit": 56,
+      "release_bit": 80
+    },
+    {
+      "blocks": 8,
+      "payload_bytes": 4096,
+      "total_us": 2835,
+      "MiB_s": 1.3778659611992945,
+      "spi_us": 1460,
+      "decode_us": 898,
+      "verify_us": 128,
+      "stop_us": 52,
+      "phase_counts": {
+        "0": 8
+      },
+      "residual_bits": 0,
+      "stop_rbit": 56,
+      "release_bit": 80
+    }
+  ],
+  "rollback": "restored_20mhz",
+  "host_verification_seconds": 0.035784124999999944,
+  "scope": "Read-only single trial per size; clock from driver, no oscilloscope; SHA/CRC independent host validation, not timed firmware read."
+}
